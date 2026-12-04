@@ -2,4 +2,8 @@ OLD/*
 lPFC_DATA/*
 *.mat
 *.DS_Store
-Manuscript*
+Manuscript/old/*
+Manuscript/*/old
+Manuscript/*Rejected*/
+Manuscript/*i/
+Manuscript/._*

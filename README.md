@@ -6,3 +6,5 @@ This repository contains the analysis code for [*Strategy-dependent coding of re
 
 1. Double-click `SW_MATLAB.mltbx` and follow the MATLAB installation prompts. The **SW_MATLAB** toolbox contains the supporting functions required by the analysis scripts.
 2. In the MATLAB Command Window, run W_version('1.1') to activate the toolbox version used by this project before running the analysis scripts.
+
+For questions, contact wangxsiyu@gmail.com
